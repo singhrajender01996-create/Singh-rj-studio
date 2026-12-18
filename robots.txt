@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://singhrajender01996-create.github.io/Singh-rj-studio/sitemap.xml
