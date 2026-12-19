@@ -9,6 +9,12 @@
   <meta name="author" content="Singh RJ Studio">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090b1b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
   <link rel="canonical" href="https://singhrajender01996-create.github.io/Singh-rj-studio/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Singh RJ Studio">
@@ -64,5 +70,10 @@
     </section>
   </main>
   <footer><div class="wrap">© 2026 Singh RJ Studio. All rights reserved.</div></footer>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+    }
+  </script>
 </body>
 </html>
