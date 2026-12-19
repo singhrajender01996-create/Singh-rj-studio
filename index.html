@@ -21,7 +21,7 @@
     .hero{padding:68px 0 48px;text-align:center}.eyebrow{color:#c7b8ff;font-size:13px;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,8vw,68px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.8px}.hero p{max-width:720px;margin:0 auto;color:var(--muted);font-size:18px}
     .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:14px;text-decoration:none;font-weight:750;border:1px solid #6c58bd;color:white;background:linear-gradient(120deg,#8056ee,#4d79e8);box-shadow:0 12px 35px #6346c833}.btn.secondary{background:#171b35;border-color:#343b66}
     .note{font-size:13px!important;margin-top:16px!important}.section{padding:34px 0}.section h2{font-size:27px;margin:0 0 10px}.section-intro{color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.card{background:linear-gradient(145deg,#171b38dd,#101329ee);border:1px solid #34365d;border-radius:19px;padding:21px;box-shadow:0 12px 35px #0003}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.pill{display:inline-block;padding:5px 10px;border-radius:99px;background:#2b2450;color:#d8caff;font-size:12px;margin-bottom:12px}
-    .download{margin:24px 0 55px;padding:30px;border-radius:24px;background:linear-gradient(120deg,#292052,#132c51);border:1px solid #51458c;text-align:center}.download h2{margin:0 0 8px}.download p{color:#d0d5ed;margin:0 auto 18px;max-width:650px}.apk-disabled{opacity:.72;cursor:not-allowed;box-shadow:none;filter:saturate(.7)}
+    .download{margin:24px 0 55px;padding:30px;border-radius:24px;background:linear-gradient(120deg,#292052,#132c51);border:1px solid #51458c;text-align:center}.download h2{margin:0 0 8px}.download p{color:#d0d5ed;margin:0 auto 18px;max-width:650px}
     footer{border-top:1px solid #292d4a;padding:22px 0 35px;color:#aab1cf;font-size:13px;text-align:center}
     a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
     @media(max-width:600px){.hero{padding:45px 0 32px}.hero p{font-size:16px}.section h2{font-size:23px}.download{padding:24px 18px}}
@@ -57,8 +57,9 @@
     </section>
     <section class="wrap download" id="download">
       <h2>Android App Download</h2>
-      <p>Singh RJ Studio का Android APK जल्द यहाँ उपलब्ध होगा। APK तैयार और सुरक्षित download के लिए upload होने के बाद यही बटन चालू किया जाएगा।</p>
-      <span class="btn apk-disabled" aria-disabled="true">Download APK — जल्द उपलब्ध होगा</span>
+      <p>Singh RJ Studio Android APK डाउनलोड करने के लिए नीचे दिए गए बटन पर दबाएँ।</p>
+      <a class="btn" href="https://drive.google.com/uc?export=download&id=1pDefANZRbF0dfvNPyc2zfjMj0It0HCZE">Download Android App (APK)</a>
+      <p class="note">अगर डाउनलोड की अनुमति माँगे, तो फ़ाइल के मालिक को Google Drive sharing में “Anyone with the link — Viewer” चालू करना होगा।</p>
       <div class="actions"><a class="btn secondary" href="https://singh-rj-ai-studio-preview-frontend.onrender.com/" target="_blank" rel="noopener">Open Web App</a></div>
     </section>
   </main>
